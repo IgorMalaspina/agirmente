@@ -570,3 +570,182 @@ button,input,textarea,select{font:inherit}
 .app-shell[data-theme="dark"] .kanban-card{border-color:var(--stroke);background:#194638}
 .app-shell[data-theme="dark"] :is(.search-box,.profile-input-row input,.category-add,.theme-setting select,.tag-catalog-add>input:first-child){border-color:var(--stroke);background:#12372e;color:#e7f2e9}
 @media(max-width:740px){.app-shell .page-content{padding:24px 16px 28px}.app-shell :is(.home-tasks-panel,.home-progress-panel,.queue-tools,.profile-card,.chat-card,.capture-card,.water-settings-card){padding:15px}.app-shell .task-row{padding:12px 10px}.app-shell .task-title{font-size:13px}.app-shell .task-meta{font-size:11px}.app-shell .task-actions{gap:5px;flex-wrap:wrap}.app-shell .focus-action{min-height:36px}.app-shell .focus-action span{display:none}.app-shell .mini-action{min-height:32px;padding:0 8px;font-size:11px}.app-shell .queue-page .task-actions .mini-action:nth-child(2){display:inline-flex}.app-shell .queue-page .task-actions .mini-action:first-child{font-size:11px}.app-shell .focus-item{padding:14px 12px}.app-shell .filter-chip{min-height:36px;font-size:11px}.app-shell .mobile-nav button{min-width:52px}}
+
+/* Workspace redesign: clearer hierarchy, familiar project navigation, calmer task lists */
+.app-shell{--workspace:#f5f7fa;--surface:#fff;--surface-muted:#f7f8fa;--stroke:#e4e8ee;--text-primary:#1f3028;--text-secondary:#53635b;--brand:#078a53;--brand-strong:#067347;--brand-wash:#e8f5ec;--radius-panel:12px;background:var(--workspace);color:var(--text-primary)}
+.app-shell .sidebar{width:250px;padding:22px 14px 16px;background:#fff;border-color:#e8ebef;box-shadow:1px 0 0 rgba(27,47,38,.02)}
+.app-shell .brand{margin:0 0 22px;padding:0 8px;min-height:42px}
+.app-shell .brand-word,.app-shell .profile-link .brand-word{color:#173d30;font-size:18px}
+.app-shell .brand-symbol{width:36px;height:36px;border-radius:11px;background:#eff7f0;color:#078a53;box-shadow:none}
+.app-shell .capture-shortcut{height:40px;margin:0 2px 22px;border:1px solid #dfe6e1;background:#f8faf9;color:#40564a;box-shadow:none}
+.app-shell .capture-shortcut:hover{border-color:#9ecdaa;background:#f1f8f3;transform:none}
+.app-shell .nav-label{margin:0 10px 8px;color:#829087;font-size:10px;letter-spacing:.07em}
+.app-shell .main-nav{gap:3px}
+.app-shell .nav-item{height:40px;padding:0 10px;border-radius:8px;color:#526159;font-size:13px}
+.app-shell .nav-item.active{background:#e9f5ed;color:#067447;box-shadow:inset 3px 0 #0a9656}
+.app-shell .nav-item.active svg{color:#078a53}
+.app-shell .nav-count{background:#edf2ef;color:#53675a}
+.app-shell .weekly-card{background:#f7faf7;border-color:#e4ece5;color:#415449}
+.app-shell .weekly-card strong{color:#415449}.app-shell .weekly-card>span{color:#68776d}
+.app-shell .profile-link{border-color:#e8ece9}.app-shell .profile-link .brand-word{font-size:12px}
+.app-shell .main-area{background:var(--workspace)}
+.app-shell .topbar{height:58px;padding-inline:clamp(24px,3.2vw,48px);background:#fff;border-color:#e8ebef;box-shadow:none;backdrop-filter:none}
+.app-shell .breadcrumb{font-size:12px;color:#79867e}.app-shell .breadcrumb strong{color:#253a2e}
+.app-shell .page-content{max-width:1500px;padding:30px clamp(24px,3.2vw,48px) 40px}
+.app-shell :is(.home-heading,.queue-heading,.assistant-heading){margin-bottom:20px}
+.app-shell .home-heading{align-items:center}
+.app-shell .home-greeting{gap:12px}.app-shell .greeting-icon{width:42px;height:42px;border-radius:12px;background:#eaf5ed;border-color:#dcebe0;box-shadow:none;color:#078a53;backdrop-filter:none}
+.app-shell :is(.home-heading h1,.queue-heading h1,.standard-page>h1,.assistant-heading h1,.page-title-block h1,.profile-page>h1){font-size:28px;letter-spacing:-.04em;color:#1e372a}
+.app-shell :is(.home-heading p,.queue-heading p,.standard-page>p,.assistant-heading p,.page-title-block p,.profile-page>p){font-size:13px;color:#58675e;line-height:1.5}
+.app-shell .date-overline{color:#6d7b72;font-size:10px;letter-spacing:.08em}
+.app-shell .quiet-button{min-height:36px;padding:0 11px;border:1px solid #dfe6e1;border-radius:8px;background:#fff;box-shadow:none;color:#3f5848;font-size:12px}
+.app-shell .quiet-button:hover{background:#f3f8f4;border-color:#a9d4b5;transform:none}
+.app-shell :is(.capture-card,.home-tasks-panel,.home-progress-panel,.queue-tools,.profile-card,.chat-card,.water-progress-card,.water-history-card,.water-settings-card){border:1px solid var(--stroke);border-radius:12px;background:#fff;box-shadow:0 1px 2px rgba(28,42,35,.025);backdrop-filter:none}
+.app-shell .capture-card{margin-bottom:22px;padding:16px 18px}
+.app-shell .capture-glyph{border-radius:9px;background:#e9f5ec;color:#078a53;box-shadow:none}
+.app-shell .capture-top strong{font-size:13px;color:#25392d}.app-shell .capture-top>div>span{font-size:11px;color:#627168}
+.app-shell .capture-input-row{height:44px;border-color:#dfe6e1;border-radius:8px;background:#fbfcfb;box-shadow:none}
+.app-shell .capture-input-row:focus-within{border-color:#4dac70;box-shadow:0 0 0 3px rgba(7,138,83,.1)}
+.app-shell .capture-input-row input{font-size:13px;color:#25392d}
+.app-shell .capture-submit,.app-shell .primary-button{border-radius:8px;background:#078a53;box-shadow:none;font-size:12px}
+.app-shell .capture-submit{height:34px;padding-inline:12px}.app-shell .capture-submit:hover,.app-shell .primary-button:hover{background:#067347;box-shadow:none;transform:translateY(-1px)}
+.app-shell .overview-cards{gap:10px;margin-bottom:16px}
+.app-shell .overview-card{min-height:76px;padding:12px 14px;border:1px solid var(--stroke);border-radius:11px;background:#fff;box-shadow:none;backdrop-filter:none}
+.app-shell .overview-card:after{display:none}.app-shell .overview-icon{width:32px;height:32px;border-radius:9px;background:#eaf5ed;color:#078a53;box-shadow:none}
+.app-shell .overview-card-blue .overview-icon{background:#eef3fb;color:#4b73ba}.app-shell .overview-card-lime .overview-icon{background:#f4f5e9;color:#8a8d27}
+.app-shell .overview-card>div strong{font-size:21px;color:#23392d}.app-shell .overview-card>div span{font-size:12px;color:#46584d}.app-shell .overview-caption{font-size:10px;color:#738078}
+.app-shell .home-dashboard-grid{grid-template-columns:minmax(0,1.3fr) minmax(280px,.85fr);gap:12px}
+.app-shell :is(.home-tasks-panel,.home-progress-panel){padding:18px}
+.app-shell .home-panel-heading{padding-bottom:12px;border-color:#edf0ee}
+.app-shell .home-panel-heading h2,.app-shell .section-heading-row h2{font-size:16px;color:#26392d}
+.app-shell .section-kicker{font-size:10px;letter-spacing:.08em;color:#75847a}
+.app-shell .text-link{font-size:12px;color:#087849}
+.app-shell .home-focus-list{gap:6px}.app-shell .focus-preview{gap:9px}
+.app-shell .focus-number{width:26px;height:26px;border-radius:8px;background:#f3f6f4;color:#6c7970;font-size:10px}
+.app-shell .task-row{min-height:55px;padding:9px 10px;gap:10px;border:1px solid transparent;border-bottom-color:#edf0ee;border-radius:8px;background:#fff;box-shadow:none;backdrop-filter:none}
+.app-shell .task-row:hover{border-color:#e4eee7;background:#f8fbf8;box-shadow:none;transform:none}
+.app-shell .task-title{font-size:13px;color:#27392e;font-weight:600}
+.app-shell .task-meta{font-size:11px;color:#68766d;line-height:1.4}
+.app-shell .category-select{min-height:24px;padding:2px 7px;border:1px solid #e3e9e4;border-radius:6px;background:#f6f8f6;color:#526258;font-size:11px}
+.app-shell .task-tag{min-height:21px;padding:3px 8px;border-radius:999px;font-size:10px}
+.app-shell .task-open-label{width:26px;height:26px;border-radius:7px;background:#f1f6f2;color:#50705a}
+.app-shell .task-actions{gap:3px;opacity:.55}.app-shell .task-actions .focus-action{min-height:30px;border:1px solid #d9e9dd;background:#f2f8f3;color:#087849;font-size:11px}
+.app-shell .task-actions .mini-action{font-size:11px}.app-shell .task-actions .icon-button{width:29px;height:29px}
+.app-shell .progress-period{min-height:28px;padding:5px 9px;border:1px solid #e4e9e5;border-radius:7px;background:#f8faf8;color:#53645a;font-size:11px}
+.app-shell .progress-summary{gap:18px}.app-shell .progress-legend{gap:12px}.app-shell .progress-legend>div{font-size:12px;color:#55655b}
+.app-shell .progress-message{margin-top:13px;padding:10px 12px;border:1px solid #e5eee7;border-radius:8px;background:#f6faf7;color:#4d6253;font-size:11px}
+.app-shell .bottom-cards{gap:10px;margin-top:14px}.app-shell .bottom-card{height:60px;border-radius:10px;background:#fff;box-shadow:none}
+.app-shell .bottom-card-copy strong{font-size:12px;color:#2e4335}.app-shell .bottom-card-copy small{font-size:11px;color:#68766d}
+.app-shell .bottom-card-icon{border-radius:9px;background:#f1f5f2;color:#548163}
+
+/* Queue: stronger view controls and flatter, scannable task rows */
+.app-shell .queue-heading{align-items:center;margin-bottom:16px}
+.app-shell .queue-heading .primary-button{min-height:36px}
+.app-shell .queue-tools{padding:14px;border-radius:11px}
+.app-shell .search-box{height:40px;border-color:#dfe6e1;border-radius:8px;background:#fff}
+.app-shell .search-box input{font-size:13px}
+.app-shell .filter-group{gap:6px;margin-top:10px;color:#65736a}
+.app-shell .filter-chip{min-height:30px;padding:5px 9px;border:1px solid transparent;border-radius:7px;background:#f3f5f4;color:#526158;font-size:11px}
+.app-shell .filter-chip:hover{border-color:#c9dece;background:#f7faf7;color:#087849}
+.app-shell .filter-chip.selected{border-color:#b8ddc2;background:#e9f5ed;color:#067447}
+.app-shell .queue-view-controls{padding-top:11px;border-top:1px solid #edf0ee}
+.app-shell .queue-view-controls>label{font-size:12px;color:#5b6b61}
+.app-shell .queue-view-controls select{min-height:34px;border-color:#dfe6e1;border-radius:7px;background:#fff;color:#34483a;font-size:12px}
+.app-shell .view-switch{padding:3px;border-color:#dfe6e1;border-radius:8px;background:#f6f8f6}
+.app-shell .view-switch button{min-height:30px;padding-inline:10px;border-radius:6px;color:#5d6c62;font-size:12px}
+.app-shell .view-switch button.active{background:#fff;color:#087849;box-shadow:0 1px 3px rgba(26,53,37,.12)}
+.app-shell .queue-count{margin:15px 2px 8px;color:#58675e;font-size:12px}
+.app-shell .queue-list-groups{display:grid;gap:16px}
+.app-shell .queue-backlog,.app-shell .queue-organized{padding:13px 14px;border:1px solid #e4e8ee;border-radius:11px;background:#fff}
+.app-shell .queue-backlog>header,.app-shell .queue-organized>header{margin-bottom:8px;padding-bottom:10px;border-bottom:1px solid #edf0ee}
+.app-shell .queue-backlog>header h2,.app-shell .queue-organized>header h2{font-size:15px;color:#2a4032}
+.app-shell .queue-backlog>header h2 span,.app-shell .queue-organized>header h2 span{min-width:22px;height:22px;border-radius:7px;background:#f0f4f1;color:#52665a;font-size:11px}
+.app-shell .queue-backlog>header p{max-width:640px;font-size:12px;color:#65736a;line-height:1.5}
+.app-shell .queue-backlog .task-row+.task-row,.app-shell .queue-organized .task-row+.task-row{border-top:1px solid #edf0ee}
+.app-shell .kanban-board{gap:10px;padding:3px 2px 12px}
+.app-shell .kanban-column{min-width:235px;border:1px solid #e2e7e4;border-radius:10px;background:#eef2ef}
+.app-shell .kanban-column>header{padding:12px 11px;border-bottom:1px solid #e1e7e3}
+.app-shell .kanban-column>header h2{font-size:12px;color:#31483a}.app-shell .kanban-column>header span{font-size:10px;color:#718077}
+.app-shell .kanban-column>header b{min-width:22px;height:22px;border-radius:7px;background:#e1e9e3;color:#52685a;font-size:10px}
+.app-shell .kanban-cards{gap:7px;padding:8px}
+.app-shell .kanban-card{padding:11px;border:1px solid #e1e6e3;border-radius:8px;background:#fff;box-shadow:0 1px 2px rgba(26,48,35,.035)}
+.app-shell .kanban-card-open strong{font-size:12px;line-height:1.45;color:#2b4033}
+.app-shell .kanban-card footer{padding-top:8px;border-top:1px solid #edf0ee}
+
+/* Other work areas keep the same workspace rhythm */
+.app-shell .standard-page{max-width:1120px}
+.app-shell .focus-title-row{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.app-shell .focus-title-row .page-title-block{padding:4px 0 18px;text-align:left}
+.app-shell .focus-title-row .page-icon{display:none}
+.app-shell .focus-title-row .focus-choose-button{margin-bottom:18px}
+.app-shell .focus-summary{padding:11px 2px;border-color:#e1e7e3;font-size:12px}
+.app-shell .focus-list{gap:8px}.app-shell .focus-item{border-radius:10px;box-shadow:none}
+.app-shell .focus-item-number{width:28px;height:28px;border-radius:8px;background:#f2f5f3;color:#52665a}
+.app-shell .focus-item-number.current{border-color:#c6e4ce;background:#eaf5ed;color:#087849}
+.app-shell .focus-item h3{font-size:14px;color:#293e31}
+.app-shell .focus-item-meta{font-size:11px;color:#68766d}
+.app-shell .focus-item-content>p{font-size:12px;color:#53645a}
+.app-shell .focus-reassurance{font-size:12px;color:#627268}
+.app-shell .assistant-heading{align-items:flex-end}.app-shell .assistant-heading .page-icon{display:none}
+.app-shell .assistant-heading .quiet-button{font-size:12px}
+.app-shell .chat-card{max-width:920px;border-radius:12px;box-shadow:none}
+.app-shell .chat-welcome{padding:22px;border-color:#edf0ee;background:#fbfcfb}
+.app-shell .chat-welcome h2{font-size:15px;color:#2b4033}.app-shell .chat-welcome>p{font-size:12px;color:#637168}
+.app-shell .suggestion-row button{min-height:34px;border-color:#dfe7e1;border-radius:8px;background:#fff;color:#47604f;font-size:11px}
+.app-shell .chat-messages{max-width:800px;max-height:460px;margin:auto;padding:22px}
+.app-shell .message-content p{font-size:13px;color:#3f5146}
+.app-shell .profile-page{max-width:900px}.app-shell .profile-page>h1{margin-top:5px}
+.app-shell .profile-card{padding:20px}.app-shell .profile-section-title strong,.app-shell .profile-settings-row strong{font-size:13px;color:#2b4033}
+.app-shell .profile-section-title span,.app-shell .profile-settings-row span{font-size:12px;color:#637168;line-height:1.5}
+.app-shell .profile-input-row input,.app-shell .category-add,.app-shell .theme-setting select,.app-shell .tag-catalog-add>input:first-child{border-radius:8px;background:#fff;color:#2b4033}
+.app-shell .health-page .water-progress-card,.app-shell .health-page .water-history-card{border-radius:12px;box-shadow:none}
+
+@media(max-width:740px){
+  .app-shell .sidebar{display:none}.app-shell .page-content{padding:20px 14px 26px}
+  .app-shell :is(.home-heading h1,.queue-heading h1,.standard-page>h1,.assistant-heading h1,.page-title-block h1,.profile-page>h1){font-size:24px}
+  .app-shell .home-heading,.app-shell .queue-heading{gap:10px;flex-wrap:wrap}
+  .app-shell .home-heading p,.app-shell .queue-heading p,.app-shell .page-title-block p{font-size:12px}
+  .app-shell .greeting-icon{width:36px;height:36px}.app-shell .greeting-icon svg{width:18px}
+  .app-shell .overview-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .app-shell .overview-card{min-height:66px;padding:8px 7px;grid-template-columns:26px 1fr;column-gap:5px}
+  .app-shell .overview-icon{width:24px;height:24px}.app-shell .overview-card>div strong{font-size:17px}
+  .app-shell .overview-card>div span{font-size:10px;line-height:1.25}.app-shell .overview-caption{display:none}
+  .app-shell .home-dashboard-grid{grid-template-columns:1fr;gap:10px}
+  .app-shell :is(.home-tasks-panel,.home-progress-panel,.queue-tools,.profile-card,.chat-card,.capture-card,.water-settings-card){padding:14px}
+  .app-shell .task-row{min-height:58px;padding:9px 8px;gap:7px}.app-shell .task-title{font-size:12px}
+  .app-shell .task-meta{font-size:10px;flex-wrap:wrap}.app-shell .task-actions{gap:3px}
+  .app-shell .focus-action{width:32px;min-width:32px;padding:0;justify-content:center}.app-shell .focus-action span{display:none}
+  .app-shell .mini-action{min-height:30px;padding:0 6px;font-size:10px}
+  .app-shell .filter-group{overflow-x:auto;flex-wrap:nowrap;padding-bottom:3px;scrollbar-width:none}
+  .app-shell .filter-chip{min-height:34px;font-size:10px;flex:none}
+  .app-shell .queue-view-controls{align-items:flex-start;flex-direction:column}
+  .app-shell .view-switch{width:100%;justify-content:space-between}
+  .app-shell .view-switch button{flex:1;justify-content:center;padding-inline:5px;font-size:11px}
+  .app-shell .queue-backlog,.app-shell .queue-organized{padding:10px 9px}
+  .app-shell .focus-title-row{align-items:flex-start;flex-direction:column;gap:0}
+  .app-shell .focus-title-row .page-title-block{padding-bottom:10px}
+  .app-shell .focus-title-row .focus-choose-button{margin:0 0 10px;min-height:36px}
+  .app-shell .focus-summary{align-items:flex-start;gap:6px;flex-direction:column}
+  .app-shell .focus-item{padding:13px 10px;gap:8px}
+  .app-shell .focus-item h3{font-size:13px}.app-shell .focus-item-actions{gap:8px}
+  .app-shell .chat-welcome{padding:16px 12px}.app-shell .chat-messages{padding:14px 10px}
+  .app-shell .profile-card{padding:15px 12px}.app-shell .bottom-cards{grid-template-columns:1fr}
+}
+.app-shell[data-theme="dark"]{--workspace:#102e27;--surface:#163d31;--surface-muted:#1a4738;--stroke:rgba(206,231,212,.2);--text-primary:#e8f3eb;--text-secondary:#b6cbbd;--brand:#71d195;--brand-strong:#8ce0a7;--brand-wash:#1d4a37}
+.app-shell[data-theme="dark"] .sidebar{background:#0e392f;border-color:#1c4b3b}
+.app-shell[data-theme="dark"] .brand-word,.app-shell[data-theme="dark"] .profile-link .brand-word{color:#eef7ef}
+.app-shell[data-theme="dark"] .nav-item{color:#c0d6c7}.app-shell[data-theme="dark"] .nav-item.active{background:#1c513b;color:#dff5e5;box-shadow:inset 3px 0 #78d6a0}
+.app-shell[data-theme="dark"] .capture-shortcut,.app-shell[data-theme="dark"] .weekly-card{border-color:var(--stroke);background:#164438;color:#dcebe0}
+.app-shell[data-theme="dark"] .weekly-card strong{color:#e2efe5}.app-shell[data-theme="dark"] .weekly-card>span{color:#b5cbbd}
+.app-shell[data-theme="dark"] .topbar{background:#12372e;border-color:var(--stroke)}
+.app-shell[data-theme="dark"] :is(.overview-card,.capture-card,.home-tasks-panel,.home-progress-panel,.queue-tools,.profile-card,.chat-card,.water-progress-card,.water-history-card,.water-settings-card,.queue-backlog,.queue-organized){border-color:var(--stroke);background:#163d31;color:#e4f0e7}
+.app-shell[data-theme="dark"] :is(.home-heading h1,.queue-heading h1,.standard-page>h1,.assistant-heading h1,.page-title-block h1,.profile-page>h1,.home-panel-heading h2,.section-heading-row h2,.task-title,.overview-card>div strong,.overview-card>div span,.queue-backlog>header h2,.queue-organized>header h2,.focus-item h3,.profile-section-title strong,.profile-settings-row strong,.chat-welcome h2,.kanban-card-open strong){color:#e7f2e9}
+.app-shell[data-theme="dark"] :is(.home-heading p,.queue-heading p,.standard-page>p,.assistant-heading p,.page-title-block p,.profile-page>p,.task-meta,.focus-item-meta,.focus-item-content>p,.profile-section-title span,.profile-settings-row span,.queue-backlog>header p,.progress-legend>div,.chat-welcome>p){color:#b9cbbd}
+.app-shell[data-theme="dark"] .task-row{border-color:rgba(206,231,212,.13);background:#173f33}
+.app-shell[data-theme="dark"] .task-row:hover{border-color:#67b985;background:#1a493a}
+.app-shell[data-theme="dark"] .queue-tools .search-box,.app-shell[data-theme="dark"] .search-box input,.app-shell[data-theme="dark"] .queue-view-controls select{border-color:var(--stroke);background:#12372e;color:#e7f2e9}
+.app-shell[data-theme="dark"] .filter-chip,.app-shell[data-theme="dark"] .view-switch{border-color:var(--stroke);background:#1b4437;color:#d8e8dc}
+.app-shell[data-theme="dark"] .filter-chip.selected,.app-shell[data-theme="dark"] .view-switch button.active{border-color:#66b986;background:#1b5139;color:#dff5e5}
+.app-shell[data-theme="dark"] .kanban-column{border-color:var(--stroke);background:#12382f}
+.app-shell[data-theme="dark"] .kanban-card{border-color:var(--stroke);background:#194638}
+.app-shell[data-theme="dark"] .focus-item,.app-shell[data-theme="dark"] .chat-welcome{border-color:var(--stroke);background:#163d31}
